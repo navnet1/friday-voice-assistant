@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Screenshot 2026-07-26 013259" src="https://github.com/user-attachments/assets/f269c41c-ee55-4454-a909-835d27b3e882" />
 # F.R.I.D.A.Y.
 
 A Python-based desktop voice assistant with a full-screen, glowing GUI. Activated by a wake word, it can open applications, control Spotify playback, answer questions via a local offline AI model, and handle a set of everyday utility commands.
