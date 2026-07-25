@@ -1,0 +1,8 @@
+.cache
+_friday_tts.mp3
+venv/
+songs/
+screenshots/
+friday_notes.txt
+__pycache__/
+*.pyc

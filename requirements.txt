@@ -1,0 +1,9 @@
+customtkinter
+SpeechRecognition
+edge-tts
+pygame
+pyaudio
+pyautogui
+psutil
+ollama
+spotipy
